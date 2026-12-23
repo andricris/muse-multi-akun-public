@@ -1,0 +1,18 @@
+# Signing — JANGAN PERNAH di-commit
+*.keystore
+*.jks
+keystore.properties
+local.properties
+
+# Hasil build
+build-manual/
+build/
+app/build/
+*.apk
+*.aab
+*.idsig
+.gradle/
+
+# PNG hasil restore-assets.sh (sumber kebenarannya file .png.b64)
+*.png
+!docs/screenshots/*.png
