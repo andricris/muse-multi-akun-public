@@ -230,17 +230,6 @@ hanya berisi agregat — jangan taruh token, secret, atau isi job di sana.
 - Sapaan Beranda "Halo!" bisa diganti sesukamu di `MainActivity.java`.
 - Tidak ada token/secret/kredensial apa pun di dalam APK maupun repo ini.
 
-## Atribusi
-
-- Pendekatan pembacaan kuota diadaptasi dari proyek MIT
-  [peraja/muse-multi](https://github.com/peraja/muse-multi)
-  (Copyright (c) 2026 peraja, MIT License).
-- Ide fitur nama otomatis/badge/status sesi terinspirasi container
-  multi-akun muse.ai lain
-  ([gustitriprayoga/muse-multi](https://github.com/gustitriprayoga/muse-multi));
-  implementasinya ditulis sendiri.
-- Maskot, hati, dan buah adalah aset gambar orisinal yang dibuat untuk
-  proyek ini.
 
 ## Lisensi
 
